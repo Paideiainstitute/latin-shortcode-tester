@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordPress Shortcode Tester</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Pane: Text Input -->
+        <div class="pane left-pane">
+            <h3>Input Text with Shortcodes</h3>
+            <textarea id="inputText" placeholder="Paste your text with shortcodes here...
+
+Example:
+[latin]amor((love))[/latin] is a powerful emotion.
+[latin-highlight id='highlight1']This text will be highlighted[/latin-highlight] when you toggle the switch."></textarea>
+        </div>
+
+        <!-- Middle Pane: Processed Text -->
+        <div class="pane middle-pane">
+            <h3>Processed Text</h3>
+            <div id="processedText" class="processed-content"></div>
+        </div>
+
+        <!-- Right Pane: Tabs -->
+        <div class="pane right-pane">
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-button active" data-tab="glosses">Glosses</button>
+                    <button class="tab-button" data-tab="highlights">Grammar Highlights</button>
+                </div>
+                
+                <!-- Glosses Tab -->
+                <div id="glosses" class="tab-content active">
+                    <h4>Latin Glosses</h4>
+                    <div id="glossesList" class="glosses-list"></div>
+                </div>
+                
+                <!-- Grammar Highlights Tab -->
+                <div id="highlights" class="tab-content">
+                    <h4>Grammar Highlights</h4>
+                    <div id="highlightsList" class="highlights-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
